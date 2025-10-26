@@ -1,0 +1,41 @@
+{
+	"schemaVersion": 1,
+	"id": "trickster-clock-ring",
+	"version": "${version}",
+	"name": "Trickster Clock Ring",
+	"description": "Adds the Clock Ring to Trickster, an accessory that automatically casts a spell every second!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/trickster-clock-ring/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"shroopy.tricksterclockring.TricksterClockRing"
+		],
+		"client": [
+			"shroopy.tricksterclockring.TricksterClockRingClient"
+		]
+	},
+	"mixins": [
+		"trickster-clock-ring.mixins.json",
+		{
+			"config": "trickster-clock-ring.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.17.3",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
